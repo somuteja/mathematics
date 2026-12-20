@@ -11,7 +11,40 @@ Lean 4 formalization of Sai Teja Somu and Andrzej Kukla, [*On Some Generalizatio
 
 ## Corrections to the paper
 
-### Theorem 1, pages 2 and 4
+### Theorem 1 (corrected)
+
+Let $S\subseteq\mathbb R$ contain all positive integers, and let $f:S\to\mathbb R$ be strictly increasing or strictly decreasing. Suppose that $f(x)$ is an integer for every positive integer $x$. Let $a,b,m$ be positive integers with $a\le b$. Assume that for every $y\in\{a,a+1,\ldots,b\}$ the congruence
+
+$$f(x)\equiv y\pmod m$$
+
+has no solution in positive integers $x$.
+
+**Increasing case.** If $f$ is strictly increasing, then for every positive integer $n$ such that $f^{-1}$ exists and **takes nonnegative values** at every integer in $[nm+a-1,nm+b]$, we have
+
+$$
+\left\lfloor f^{-1}(nm+a-1)\right\rfloor
+=\left\lfloor f^{-1}(nm+a)\right\rfloor
+=\cdots
+=\left\lfloor f^{-1}(nm+b)\right\rfloor.
+$$
+
+**Decreasing case.** If $f$ is strictly decreasing, then for every positive integer $n$ such that $f^{-1}$ exists and **takes nonnegative values** at every integer in $[nm+a,nm+b+1]$, we have
+
+$$
+\left\lfloor f^{-1}(nm+a)\right\rfloor
+=\left\lfloor f^{-1}(nm+a+1)\right\rfloor
+=\cdots
+=\left\lfloor f^{-1}(nm+b+1)\right\rfloor.
+$$
+
+By monotonicity, it suffices to check nonnegativity at the endpoint with the smallest inverse value. The [Lean proofs](RamanujanFloors/Chains.lean) use these equivalent endpoint conditions.
+
+| Case | Additional hypothesis | Verified statement |
+| --- | --- | --- |
+| Increasing | $f^{-1}(nm+a-1)\ge 0$ | `theorem1_increasing_chain` |
+| Decreasing | $f^{-1}(nm+b+1)\ge 0$ | `theorem1_decreasing_chain` |
+
+### Why Theorem 1 needs a correction (pages 2 and 4)
 
 **Where the proof fails.** In the increasing case the proof sets $c=\lfloor f^{-1}(nm+a-1)\rfloor$. It uses the forbidden residues at $c+1$ to infer $nm+b<f(c+1)$. But $c+1$ can be nonpositive. Then the hypotheses guarantee neither that $c+1$ belongs to the domain nor that $f(c+1)$ avoids those residues. The failure persists even for continuous functions defined on all of $\mathbb R$.
 
@@ -19,13 +52,6 @@ Lean 4 formalization of Sai Teja Somu and Andrzej Kukla, [*On Some Generalizatio
 | --- | --- | --- | --- |
 | Increasing | $f(x)=x+4+\max(x,0)$, $n=a=b=1$, $m=2$ | $f(r)=2r+4$ is even, so it avoids 1 modulo 2. | $f^{-1}(2)=-2$ and $f^{-1}(3)=-1$ have different floors. |
 | Decreasing | $f(x)=3-x-\max(x,0)$, $n=1$, $m=a=b=2$ | $f(r)=3-2r$ is odd, so it avoids 2 modulo 2. | $f^{-1}(4)=-1$ and $f^{-1}(5)=-2$ have different floors. |
-
-**Suggested amendment.** Retain the existing hypotheses and require that the smallest preimage in the chain be nonnegative.
-
-| Case | Additional hypothesis | Verified statement |
-| --- | --- | --- |
-| Increasing | $f^{-1}(nm+a-1)\ge 0$ | `theorem1_increasing_chain` |
-| Decreasing | $f^{-1}(nm+b+1)\ge 0$ | `theorem1_decreasing_chain` |
 
 **Why this suffices.** If two preimages $u\le v$ have different floors, the integer $r=\lfloor v\rfloor$ satisfies $u<r\le v$. Since $u\ge 0$, the integer $r$ is positive. Monotonicity in the appropriate direction and integrality give $nm+a\le f(r)\le nm+b$, contradicting the residue hypothesis. This argument only evaluates $f$ at preimages and at a positive integer. It also works when $0$ lies outside the domain.
 
