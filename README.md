@@ -7,8 +7,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On integer sequences in product sets](OnIntegerSequencesInProductSets/)
 - [On Some Generalizations to Floor Function Identities of Ramanujan](OnSomeGeneralizationsToFloorFunctionIdentitiesOfRamanujan/), with Andrzej Kukla
 - [On the distribution of numbers related to the divisors of $x^n-1$](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/)
+- [On the coefficients of divisors of $x^n-1$](OnTheCoefficientsOfDivisorsOfXN-1/)
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Coefficients of divisors of $x^n-1$
+
+In this [paper](https://doi.org/10.1016/j.jnt.2016.02.029) I show that any finite integer sequence can occur as the first nonconstant coefficients of a divisor of some $x^n-1$. The [Lean formalization](OnTheCoefficientsOfDivisorsOfXN-1/) also proves the prescribed factor count result and the sharp bounds on coefficient heights.
+
+**Correction to the proof of Proposition 2.1.** On page 287 the second factor in the two-factor construction should be $\Phi_{2N}$ in place of $\Phi_{p'}$. The proposition holds as stated. The [project README](OnTheCoefficientsOfDivisorsOfXN-1/#correction-to-the-proof-of-proposition-21) explains the correction and includes commands to check both identities in Lean.
 
 ## Divisors of $x^n-1$
 
