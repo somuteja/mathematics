@@ -6,8 +6,13 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [Tupper’s formula for *m* colours and *n* dimensions](TuppersSelfReferentialFormulaForMDimensionsAndNColors/), with Vidyanshu Mishra
 - [On integer sequences in product sets](OnIntegerSequencesInProductSets/)
 - [On Some Generalizations to Floor Function Identities of Ramanujan](OnSomeGeneralizationsToFloorFunctionIdentitiesOfRamanujan/), with Andrzej Kukla
+- [On the distribution of numbers related to the divisors of $x^n-1$](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/)
 
-Each project includes the paper, Lean proofs, and verification instructions.
+Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Divisors of $x^n-1$
+
+I count positive integers $n$ for which a divisor of $x^n-1$ has constant term 1 and a prescribed sequence of coefficients in degrees 1 through $r$. The [Lean formalization](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/) proves Lemmas 3.1–3.5 and [Theorem 3.6](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/DivisorDensity/Main.lean#L45) of my [paper](https://doi.org/10.1016/j.jnt.2016.06.004), including the natural density $1/\ell$ and the error bound for the counting function.
 
 ## Floor function identities of Ramanujan
 
