@@ -1,0 +1,10 @@
+name = "ramanujanFloors"
+defaultTargets = ["RamanujanFloors"]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "cb243b0c74016b297981504d752af9e54cb37fe4"
+
+[[lean_lib]]
+name = "RamanujanFloors"

@@ -1,0 +1,64 @@
+✔ [9698/10493] Built RamanujanFloors.Chains (737ms)
+✔ [12097/12099] Built RamanujanFloors (519ms)
+Build completed successfully (12099 jobs).
+RamanujanFloors.Hermite   14 declarations
+RamanujanFloors.Inverse   21 declarations
+RamanujanFloors.Chains   2 declarations
+RamanujanFloors.Roots   18 declarations
+RamanujanFloors.Pair   22 declarations
+RamanujanFloors.Introduction   3 declarations
+RamanujanFloors.Exceptions   10 declarations
+RamanujanFloors.Approximation   18 declarations
+RamanujanFloors.Finiteness   4 declarations
+RamanujanFloors.Means   23 declarations
+RamanujanFloors.Several   3 declarations
+RamanujanFloors   0 declarations
+Checked 138 declarations.
+RamanujanFloors.theorem1_increasing {S : Set ℝ} {f : ℝ → ℝ} {m a b : ℤ} (hS : ∀ (c : ℤ), 0 < c → ↑c ∈ S)
+  (hf : StrictMonoOn f S) (h : Avoids f m a b) (n : ℤ) {u v : ℝ} (hu : u ∈ S) (hv : v ∈ S) (hu0 : 0 ≤ u)
+  (lo : ↑(n * m + a - 1) ≤ f u) (ord : f u ≤ f v) (hi : f v ≤ ↑(n * m + b)) : ⌊u⌋ = ⌊v⌋
+RamanujanFloors.theorem1_decreasing {S : Set ℝ} {f : ℝ → ℝ} {m a b : ℤ} (hS : ∀ (c : ℤ), 0 < c → ↑c ∈ S)
+  (hf : StrictAntiOn f S) (h : Avoids f m a b) (n : ℤ) {u v : ℝ} (hu : u ∈ S) (hv : v ∈ S) (hu0 : 0 ≤ u)
+  (lo : ↑(n * m + a) ≤ f v) (ord : f v ≤ f u) (hi : f u ≤ ↑(n * m + b + 1)) : ⌊u⌋ = ⌊v⌋
+RamanujanFloors.theorem1_increasing_chain {S : Set ℝ} {f : ℝ → ℝ} {m a b : ℤ} (hS : ∀ (c : ℤ), 0 < c → ↑c ∈ S)
+  (hf : StrictMonoOn f S) (h : Avoids f m a b) (n : ℤ) (g : ℤ → ℝ)
+  (hinv : ∀ z ∈ Set.Icc (n * m + a - 1) (n * m + b), g z ∈ S ∧ f (g z) = ↑z) (h0 : 0 ≤ g (n * m + a - 1)) (z : ℤ) :
+  z ∈ Set.Icc (n * m + a - 1) (n * m + b) → ⌊g (n * m + a - 1)⌋ = ⌊g z⌋
+RamanujanFloors.theorem1_decreasing_chain {S : Set ℝ} {f : ℝ → ℝ} {m a b : ℤ} (hS : ∀ (c : ℤ), 0 < c → ↑c ∈ S)
+  (hf : StrictAntiOn f S) (h : Avoids f m a b) (n : ℤ) (g : ℤ → ℝ)
+  (hinv : ∀ z ∈ Set.Icc (n * m + a) (n * m + b + 1), g z ∈ S ∧ f (g z) = ↑z) (h0 : 0 ≤ g (n * m + b + 1)) (z : ℤ) :
+  z ∈ Set.Icc (n * m + a) (n * m + b + 1) → ⌊g z⌋ = ⌊g (n * m + b + 1)⌋
+RamanujanFloors.theorem1_counterexample : ∃ f, StrictMono f ∧ Avoids f 2 1 1 ∧ ∃ u v, f u = 2 ∧ f v = 3 ∧ ⌊u⌋ ≠ ⌊v⌋
+RamanujanFloors.theorem1_decreasing_counterexample :
+  ∃ f, StrictAnti f ∧ Avoids f 2 2 2 ∧ ∃ u v, f u = 4 ∧ f v = 5 ∧ ⌊u⌋ ≠ ⌊v⌋
+RamanujanFloors.theorem2 :
+  ∃ E,
+    E.Finite ∧
+      (∀ a ∈ E, ↑a.1 = ⌊(3 / 2) ^ a.2⌋) ∧
+        ∀ (n k : ℕ), 0 < n → 1 < k → (n, k) ∉ E → ⌊root k ↑n + root k (↑n + 1)⌋ = ⌊2 * root k (↑n + 1 / 2)⌋
+RamanujanFloors.theorem3 {l n k p : ℕ} (x : Fin l → ℕ) (hl : 0 < l) (hn : 0 < n) (hk : 0 < k) (hp : Nat.Prime p)
+  (hd : p ∣ l) (hnd : ¬p ^ k ∣ l) (hs : ¬p ∣ ∑ i, x i) (bound : l ^ (k - 1) * ∑ i, x i ^ 2 ≤ 2 * n) :
+  ⌊∑ i, root k (↑n + ↑(x i))⌋ = ⌊↑l * root k (↑n + (∑ i, ↑(x i)) / ↑l)⌋
+RamanujanFloors.corollary4 (x : ℝ) {n : ℕ} (hn : 1 < n) :
+  HasSum (fun j => ∑ i ∈ (Finset.range n).erase 0, ⌊x / ↑n ^ (j + 1) + ↑i / ↑n⌋) (if 0 ≤ x then ⌊x⌋ else ⌊x⌋ + 1)
+RamanujanFloors.corollary5 (m : ℕ) : HasSum (fun i => ⌊(↑m + 2 ^ i) / 2 ^ (i + 1)⌋) ↑m
+RamanujanFloors.corollary6 (a b n j : ℕ) (ha : 0 < a) (hj : 1 ≤ j) (hj' : j ≤ 3) :
+  ⌊(↑b + √(4 * ↑n + 1)) / ↑a⌋ = ⌊(↑b + √(4 * ↑n + ↑j)) / ↑a⌋
+RamanujanFloors.corollary7 (a b n j : ℕ) (ha : 0 < a) (hj : 1 ≤ j) (hj' : j ≤ 7) :
+  ⌊(↑b + (9 * ↑n + 1) ^ 3⁻¹) / ↑a⌋ = ⌊(↑b + (9 * ↑n + ↑j) ^ 3⁻¹) / ↑a⌋
+RamanujanFloors.lemma8 (n : ℕ) {k : ℕ} (hk : 1 < k) :
+  ⌊root k (2 ^ k * ↑n + 2 ^ (k - 1) - 1)⌋ = ⌊root k (2 ^ k * ↑n + 2 ^ (k - 1))⌋
+RamanujanFloors.lemma9 {n k : ℕ} (hk : 1 < k) (h : 2 ^ k ≤ 8 * n) :
+  root k (2 ^ k * ↑n + 2 ^ (k - 1) - 1) < root k ↑n + root k (↑n + 1)
+RamanujanFloors.lemma10 (n : ℕ) {k : ℕ} (hk : 1 < k) : root k ↑n + root k (↑n + 1) < root k (2 ^ k * ↑n + 2 ^ (k - 1))
+RamanujanFloors.ramanujan1 (n : ℝ) : ⌊n / 3⌋ + ⌊(n + 2) / 6⌋ + ⌊(n + 4) / 6⌋ = ⌊n / 2⌋ + ⌊(n + 3) / 6⌋
+RamanujanFloors.ramanujan2 (n : ℕ) : ⌊1 / 2 + √(↑n + 1 / 2)⌋ = ⌊1 / 2 + √(↑n + 1 / 4)⌋
+RamanujanFloors.ramanujan3 (n : ℕ) (hn : 0 < n) : ⌊√↑n + √(↑n + 1)⌋ = ⌊√(4 * ↑n + 2)⌋
+'RamanujanFloors.theorem1_increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamanujanFloors.theorem1_decreasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamanujanFloors.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RamanujanFloors.theorem3' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying 46 public theorems and their dependencies
+Uses axioms: propext, Classical.choice, Quot.sound
+Running Lean default kernel on the solution
+Lean default kernel accepts the solution
