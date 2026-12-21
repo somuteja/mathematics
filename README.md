@@ -9,8 +9,19 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On the distribution of numbers related to the divisors of $x^n-1$](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/)
 - [On the coefficients of divisors of $x^n-1$](OnTheCoefficientsOfDivisorsOfXN-1/)
 - [On power values of sum of divisors function in arithmetic progressions](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/), with Vidyanshu Mishra
+- [On some series with gaps](OnSomeSeriesWithGaps/), with Johnathan Haw, Vincent Nguyen and Duc Van Khanh Tran
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## On some series with gaps
+
+In our [paper](https://doi.org/10.1016/j.jmaa.2023.127479), Johnathan Haw, Vincent Nguyen, Duc Van Khanh Tran and I evaluate the double sum
+
+$$
+\sum_{n=1}^{\infty}\sum_{m=0}^{\infty}\frac{1}{(n+km)^3}
+$$
+
+for every positive integer $k$. For $k=2$, the sum is $\pi^2/12+7\zeta(3)/16$. The [Lean formalization](OnSomeSeriesWithGaps/) proves both propositions and all eight corollaries. It also [proves the Euler product](OnSomeSeriesWithGaps/Gaps/Primes.lean) over primes congruent to 3 or 5 modulo 8 and uses its value, $\sqrt{2}$, to show that infinitely many primes lie in these two classes combined.
 
 ## Power values of the sum of divisors
 
