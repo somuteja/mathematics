@@ -1,0 +1,158 @@
+⚠ [3726/4149] Replayed PrimeNumberTheoremAnd.Wiener
+warning: PrimeNumberTheoremAnd/Wiener.lean:2483:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Wiener.lean:3245:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [3999/4149] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorConvergence
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean:45:2: Try this:
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean:47:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean:84:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorConvergence.lean:305:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4048/4149] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorFiber
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorFiber.lean:99:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4049/4149] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.DivisorComplement
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/DivisorComplement.lean:374:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4087/4149] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Summability
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean:242:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean:341:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean:431:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean:434:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Summability.lean:509:4: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [4112/4149] Replayed PrimeNumberTheoremAnd.Mathlib.Analysis.Complex.HadamardFactorization.Growth
+warning: PrimeNumberTheoremAnd/Mathlib/Analysis/Complex/HadamardFactorization/Growth.lean:149:2: Try this:
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+ShiftedPrimes.Incidence   16 declarations
+ShiftedPrimes.Estimates   10 declarations
+ShiftedPrimes.Average   10 declarations
+ShiftedPrimes   6 declarations
+Checked 42 declarations.
+def ShiftedPrimes.primes : ℝ → Finset ℕ :=
+fun x => Finset.filter Nat.Prime (Finset.Ioc 0 ⌊x⌋₊)
+def ShiftedPrimes.smooth : ℕ → ℕ → ℝ → ℝ → Finset ℕ :=
+fun a b x y => {p ∈ primes x | x / 2 ≤ ↑p ∧ p ≡ b [MOD a] ∧ ∀ (r : ℕ), Nat.Prime r → r ∣ p + 1 → ↑r ≤ y}
+ShiftedPrimes.incidence {a b : ℕ} (ha : 0 < a) (hb : b.Coprime a) {x u v α : ℝ} (hx : 1 ≤ x) (ha' : ↑a ≤ x ^ u)
+  (hv : v ≤ α) (hu : x + 1 < x ^ (3 * u)) (hα : x + 1 < x ^ (u + α)) :
+  ∑ q ∈ window x u v, ↑(part (a * q) (ShiftedPrimes.residue a b q) x).card -
+      ∑ q ∈ window x u v, ↑(part (a * q) (ShiftedPrimes.residue a b q) (x / 2)).card ≤
+    2 * ↑(smooth a b x (x ^ α)).card
+ShiftedPrimes.average {θ : ℝ} (hθ : θ < 1 / 2) :
+  ∃ C,
+    0 < C ∧
+      ∀ {a b : ℕ},
+        0 < a →
+          b.Coprime a →
+            ∀ (Q : Finset ℕ) (y : ℝ),
+              3 ≤ y →
+                (∀ q ∈ Q, Nat.Prime q ∧ a < q ∧ ↑a * ↑q ≤ y ^ θ) →
+                  |total a b Q y - count y * weight a Q| ≤ C * y / Real.log y ^ 2
+ShiftedPrimes.lemma1 {α : ℝ} (hα : 1 / 2 < α) :
+  ∃ γ,
+    0 < γ ∧
+      ∀ (a : ℕ),
+        0 < a →
+          ∃ x₁,
+            0 < x₁ ∧
+              ∀ (b : ℕ),
+                b.Coprime a → ∀ (x : ℝ), x₁ ≤ x → γ * x / (↑a.totient * Real.log x) ≤ ↑(smooth a b x (x ^ α)).card
+'ShiftedPrimes.lemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftedPrimes
+replaying ShiftedPrimes.Incidence
+replaying ShiftedPrimes.Average
+replaying ShiftedPrimes.Estimates
+replaying ShiftedPrimes with --fresh
+Fresh kernel replay succeeded.

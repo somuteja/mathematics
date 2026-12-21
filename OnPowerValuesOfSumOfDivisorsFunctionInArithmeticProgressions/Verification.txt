@@ -1,0 +1,65 @@
+Build completed successfully (12163 jobs).
+SigmaPowers.Counting   11 declarations
+SigmaPowers.Selection   7 declarations
+SigmaPowers.Products   8 declarations
+SigmaPowers.Primes   17 declarations
+SigmaPowers.Theorems   12 declarations
+SigmaPowers.Generators   10 declarations
+SigmaPowers.Mass   15 declarations
+SigmaPowers.Subgroup   10 declarations
+SigmaPowers.Explicit   8 declarations
+SigmaPowers.Questions   16 declarations
+SigmaPowers   0 declarations
+Checked 114 declarations.
+def SigmaPowers.SigmaPower : ℕ → ℕ → Prop :=
+fun k n => ∃ y, 0 < y ∧ ∑ d ∈ n.divisors, d = y ^ k
+def SigmaPowers.threshold : ℕ → ℕ → ℕ :=
+fun L D => ⌈5 * ↑L ^ 2 * ↑D * Real.log (3 * ↑L * ↑D)⌉₊
+SigmaPowers.lemma2 {G ι : Type} [AddCommGroup G] [Fintype G] {L : ℕ} (hL : 0 < L) (hG : 1 < Nat.card G)
+  (hkill : ∀ (x : G), L • x = 0) (s : Finset ι) (f : ι → G) (hne : ∀ i ∈ s, f i ≠ 0)
+  (hs : threshold L (ArithmeticFunction.cardFactors (Nat.card G)) ≤ s.card) :
+  ∃ H, H ≠ ⊥ ∧ ∀ y ∈ H, ∃ u ⊆ s, (∀ i ∈ u, f i ∈ H) ∧ ∑ i ∈ u, f i = y
+SigmaPowers.lemma3 {k t : ℕ} (hk : 2 ≤ k) (ht : 0 < t) (hkt : k.Coprime t) (S A : Finset ℕ) (hS : S.Nonempty)
+  (hw : ∀ i ∈ A, 0 < i ∧ i.primeFactors ⊆ S)
+  (hs : threshold (k * t) (S.card * ArithmeticFunction.cardFactors k + ArithmeticFunction.cardFactors t) ≤ A.card) :
+  ∃ u ⊆ A, u.Nonempty ∧ u.card ≡ 1 [MOD t] ∧ ∃ y, 0 < y ∧ ∏ i ∈ u, i = y ^ k
+'SigmaPowers.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowers.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+SigmaPowers.prime_supply {a b : ℕ} (ha : 0 < a) (hb : b.Coprime a) (C : ℕ) :
+  ∀ᶠ (x : ℝ) in Filter.atTop,
+    ∃ P S,
+      C * (S.card + 1) ≤ P.card ∧
+        (∀ q ∈ S, Nat.Prime q) ∧ ∀ p ∈ P, Nat.Prime p ∧ x / 2 < ↑p ∧ ↑p ≤ x ∧ p ≡ b [MOD a] ∧ (p + 1).primeFactors ⊆ S
+SigmaPowers.power_selection {k t : ℕ} (hk : 0 < k) (ht : 0 < t) (hkt : k.Coprime t) :
+  ∃ C,
+    ∀ (A S : Finset ℕ) (w : ℕ → ℕ),
+      (∀ i ∈ A, 0 < w i ∧ (w i).primeFactors ⊆ S) →
+        C * (S.card + 1) ≤ A.card → ∃ u ⊆ A, u.Nonempty ∧ u.card ≡ 1 [MOD t] ∧ ∃ y, 0 < y ∧ ∏ i ∈ u, w i = y ^ k
+SigmaPowers.lemma4 {a b k : ℕ} (ha : 0 < a) (hab : a.Coprime b) (hk : 2 ≤ k) (hord : (orderOf ↑b).Coprime k) :
+  ∀ᶠ (x : ℝ) in Filter.atTop,
+    ∃ n,
+      0 < n ∧
+        x / 2 < ↑n ∧
+          Squarefree n ∧ n ≡ b [MOD a] ∧ SigmaPower k n ∧ ∀ p ∈ n.primeFactors, x / 2 < ↑p ∧ ↑p ≤ x ∧ p ≡ b [MOD a]
+SigmaPowers.theorem1 {a b k : ℕ} (ha : 0 < a) (hab : a.Coprime b) (hk : 2 ≤ k) (hord : (orderOf ↑b).Coprime k) :
+  {n | 0 < n ∧ n ≡ b [MOD a] ∧ SigmaPower k n}.Infinite
+SigmaPowers.theorem1_progression {a b k : ℕ} (ha : 0 < a) (hab : a.Coprime b) (hk : 2 ≤ k)
+  (hord : (orderOf ↑b).Coprime k) : {n | 0 < n ∧ SigmaPower k (a * n + b)}.Infinite
+SigmaPowers.corollary1 {a k : ℕ} (ha : 0 < a) (hk : 2 ≤ k) : {n | 0 < n ∧ n ≡ 1 [MOD a] ∧ SigmaPower k n}.Infinite
+SigmaPowers.infinite_of_one {a b k : ℕ} (ha : 0 < a) (hk : 2 ≤ k) {m : ℕ} (hm : 0 < m) (he : m ≡ b [MOD a])
+  (hp : SigmaPower k m) : {n | 0 < n ∧ SigmaPower k (a * n + b)}.Infinite
+SigmaPowers.theorem2 {a k : ℕ} (ha : 0 < a) (b : ℕ) (hk : 2 ≤ k) :
+  (∀ (n : ℕ), 0 < n → ¬SigmaPower k (a * n + b)) ∨ {n | 0 < n ∧ SigmaPower k (a * n + b)}.Infinite
+'SigmaPowers.lemma4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowers.theorem1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowers.corollary1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SigmaPowers.theorem2' depends on axioms: [propext, Classical.choice, Quot.sound]
+SigmaPowers.all_progressions_of_not_Q1 (h : ¬Q1) {a k : ℕ} (ha : 0 < a) (b : ℕ) (hk : 2 ≤ k) :
+  {n | 0 < n ∧ SigmaPower k (a * n + b)}.Infinite
+SigmaPowers.not_Q3_of_Q4 (h : Q4) : ¬Q3
+SigmaPowers.table_first_row : solutions 100 7 0 2 = {70} ∧ solutions 100 7 1 2 = {1, 22}
+'SigmaPowers.table_first_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+Replaying 27 public theorems and their dependencies
+Uses axioms: propext, Classical.choice, Quot.sound
+Running Lean default kernel on the solution
+Lean default kernel accepts the solution

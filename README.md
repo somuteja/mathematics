@@ -8,8 +8,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On Some Generalizations to Floor Function Identities of Ramanujan](OnSomeGeneralizationsToFloorFunctionIdentitiesOfRamanujan/), with Andrzej Kukla
 - [On the distribution of numbers related to the divisors of $x^n-1$](OnTheDistributionOfNumbersRelatedToDivisorsOfXN-1/)
 - [On the coefficients of divisors of $x^n-1$](OnTheCoefficientsOfDivisorsOfXN-1/)
+- [On power values of sum of divisors function in arithmetic progressions](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/), with Vidyanshu Mishra
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Power values of the sum of divisors
+
+In our [paper](https://doi.org/10.1007/s13226-023-00367-5), Vidyanshu Mishra and I prove that for $a\ge 1$, $b\ge 0$ and $k\ge 2$, if $\sigma(an+b)$ is a perfect $k$-th power for one positive integer $n$, then it is a perfect $k$-th power for infinitely many such $n$. The [Lean formalization](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/) also proves that infinitely many solutions exist when $a$ and $b$ are coprime and the order of $b$ modulo $a$ is coprime to $k$.
+
+**A minor discrepancy in Table 1.** Lean verifies that $70$ is the only positive multiple of 7 up to 100 with a square divisor sum, $\sigma(70)=144$. Thus $N(100;7,0,2)=1$, while the [preprint](https://arxiv.org/pdf/2201.06939v2#page=7) gives 2. [Recomputing the six larger rows](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/#section-3-and-table-1) also gives one fewer in the $0\bmod 7$ column each time. The discrepancy does not affect either theorem.
 
 ## Coefficients of divisors of $x^n-1$
 
