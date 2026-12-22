@@ -1,6 +1,6 @@
 # Bounded clusters of practical numbers
 
-Lean 4 formalization of Sai Teja Somu’s [An Explicit Construction of Bounded Clusters of Practical Numbers] https://www.alphaxiv.org/pdf/2612.bounded-clusters-practical-numbers.
+Lean 4 formalization of Sai Teja Somu’s (See https://www.alphaxiv.org/pdf/2612.bounded-clusters-practical-numbers, https://hexagonmath.org/pdf/2612.05685v1).
 
 The main result is [`Practical.main`](Practical/Clusters.lean). For every positive integer `r`, infinitely many natural numbers `x` give closed intervals `[x, x + c (r-1)]` containing at least `r` distinct practical numbers. For each positive `k`, the liminf of the gaps `P (j+k) - P j` is at most `c k`, where `c 0 = 0` and `c (i+1) = 4 * 3 ^ c i`.
 
