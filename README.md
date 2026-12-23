@@ -11,8 +11,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On power values of sum of divisors function in arithmetic progressions](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/), with Vidyanshu Mishra
 - [On some series with gaps](OnSomeSeriesWithGaps/), with Johnathan Haw, Vincent Nguyen and Duc Van Khanh Tran
 - [On unavoidable obstructions in Gaussian walks](OnUnavoidableObstructionsInGaussianWalks/), with Ram Krishna Pandey
+- [Additive complements for a given asymptotic density](AdditiveComplementsOfGivenAsymptoticDensity/), with Alain Faisant, Georges Grekos and Ram Krishna Pandey
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Additive complements for a given asymptotic density
+
+In our [paper](https://arxiv.org/abs/1809.07584), Alain Faisant, Georges Grekos, Ram Krishna Pandey and I show that for any nonempty finite set $B\subseteq\mathbb{N}$ and any $\alpha\in[0,1]$, there is a set $A\subseteq\mathbb{N}$ such that $A+B$ has asymptotic density $\alpha$. We also show that for each integer $k\ge 2$, a single set $A$ can satisfy $d(jA)=j\alpha/k$ for every $1\le j\le k$, where $jA$ is the sum of $j$ copies of $A$.
+
+The [Lean formalization](AdditiveComplementsOfGivenAsymptoticDensity/) includes [proofs following the paper](AdditiveComplementsOfGivenAsymptoticDensity/Complements/Paper.lean) and alternative proofs of both theorems. It makes the empty-set case of Theorem 1.2 explicit. If $B=\varnothing$, only $\alpha=0$ is possible. For Theorem 1.3, an irrational rotation gives the required densities even at $\alpha=1$.
 
 ## On unavoidable obstructions in Gaussian walks
 
