@@ -12,8 +12,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On some series with gaps](OnSomeSeriesWithGaps/), with Johnathan Haw, Vincent Nguyen and Duc Van Khanh Tran
 - [On unavoidable obstructions in Gaussian walks](OnUnavoidableObstructionsInGaussianWalks/), with Ram Krishna Pandey
 - [Additive complements for a given asymptotic density](AdditiveComplementsOfGivenAsymptoticDensity/), with Alain Faisant, Georges Grekos and Ram Krishna Pandey
+- [On Some Results on Practical Numbers](OnSomeResultsOnPracticalNumbers/), with Ting Hon Stanford Li and Andrzej Kukla
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## On Some Results on Practical Numbers
+
+In our [paper](https://math.colgate.edu/~integers/x68/x68.pdf), Ting Hon Stanford Li, Andrzej Kukla and I give a [criterion](OnSomeResultsOnPracticalNumbers/Results/Quadratic.lean) for a quadratic $ax^2+bx+c$ with positive integer coefficients to take infinitely many distinct practical values. We also [prove](OnSomeResultsOnPracticalNumbers/Results/Representations.lean) that every positive integer congruent to $1$ modulo $8$ is the sum of a square and a practical number. Each of the other seven residue classes contains infinitely many integers with no such representation.
+
+**Correction to the proof of Theorem 3.3.** The progression $24n+11$ includes $227=15^2+2$, and $2$ is practical. The [Lean proof](OnSomeResultsOnPracticalNumbers/Results/Obstructions.lean) adds the condition $m\equiv 16\pmod{19}$ in each of the seven classes. This rules out the remaining possible practical summands $1,2,4,8$ and leaves the theorem unchanged.
 
 ## Additive complements for a given asymptotic density
 
