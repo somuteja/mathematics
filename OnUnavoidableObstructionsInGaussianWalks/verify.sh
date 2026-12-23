@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+lake build
+lake env lean Audit.lean
+lake env leanchecker -v GaussianWalks

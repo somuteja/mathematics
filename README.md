@@ -10,8 +10,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On the coefficients of divisors of $x^n-1$](OnTheCoefficientsOfDivisorsOfXN-1/)
 - [On power values of sum of divisors function in arithmetic progressions](OnPowerValuesOfSumOfDivisorsFunctionInArithmeticProgressions/), with Vidyanshu Mishra
 - [On some series with gaps](OnSomeSeriesWithGaps/), with Johnathan Haw, Vincent Nguyen and Duc Van Khanh Tran
+- [On unavoidable obstructions in Gaussian walks](OnUnavoidableObstructionsInGaussianWalks/), with Ram Krishna Pandey
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## On unavoidable obstructions in Gaussian walks
+
+In our [paper](https://doi.org/10.5281/zenodo.10629962), Ram Krishna Pandey and I study unit-step walks on the integer lattice. If a walk visits two points on the same row at distance $n$, which horizontal distances $d$ must occur? For positive integers $n$ and $d$, write $n=kd+r$ with $-d/2\le r<d/2$. Then $d$ is unavoidable exactly when $k>|r|$.
+
+The [Lean proof](OnUnavoidableObstructionsInGaussianWalks/GaussianWalks/Sequence.lean) covers finite and infinite walks. The [project README](OnUnavoidableObstructionsInGaussianWalks/#counting-unavoidable-distances) gives the exact count of unavoidable distances and explains the cutoff and boundary term in Theorem 2.6.
 
 ## On some series with gaps
 
