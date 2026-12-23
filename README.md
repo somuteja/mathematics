@@ -13,8 +13,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On unavoidable obstructions in Gaussian walks](OnUnavoidableObstructionsInGaussianWalks/), with Ram Krishna Pandey
 - [Additive complements for a given asymptotic density](AdditiveComplementsOfGivenAsymptoticDensity/), with Alain Faisant, Georges Grekos and Ram Krishna Pandey
 - [On Some Results on Practical Numbers](OnSomeResultsOnPracticalNumbers/), with Ting Hon Stanford Li and Andrzej Kukla
+- [On Sums of Practical Numbers and Polygonal Numbers](OnSumsOfPracticalNumbersAndPolygonalNumbers/), with Duc Van Khanh Tran
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## On Sums of Practical Numbers and Polygonal Numbers
+
+In our [paper](https://cs.uwaterloo.ca/journals/JIS/VOL27/Somu/somu5.pdf), Duc Van Khanh Tran and I prove that every positive integer is the sum of a practical number and a [triangular number](OnSumsOfPracticalNumbersAndPolygonalNumbers/Polygonal/Triangular.lean), allowing zero as a triangular number. For each fixed integer $s \ge 4$, every sufficiently large integer is the sum of a practical number and [two $s$-gonal numbers](OnSumsOfPracticalNumbersAndPolygonalNumbers/Polygonal/Eventual.lean).
+
+The [Lean proof of Proposition 12(a)](OnSumsOfPracticalNumbersAndPolygonalNumbers/Polygonal/Exceptions.lean) shows why one $s$-gonal number need not suffice. When $s \equiv 0$ or $4 \pmod{12}$, infinitely many positive integers cannot be written as the sum of a practical number and a single $s$-gonal number.
 
 ## On Some Results on Practical Numbers
 
