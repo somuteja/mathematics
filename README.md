@@ -15,8 +15,15 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [On Some Results on Practical Numbers](OnSomeResultsOnPracticalNumbers/), with Ting Hon Stanford Li and Andrzej Kukla
 - [On Sums of Practical Numbers and Polygonal Numbers](OnSumsOfPracticalNumbersAndPolygonalNumbers/), with Duc Van Khanh Tran
 - [Sumsets with Prescribed Lower and Upper Asymptotic Densities](SumsetsWithPrescribedLowerAndUpperAsymptoticDensity/), with Georges Grekos and Ram Krishna Pandey
+- [Sumsets with Prescribed Lower and Upper Asymptotic Densities II](SumsetsWithPrescribedLowerAndUpperAsymptoticDensityII/), with Georges Grekos and Ram Krishna Pandey
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Sumsets with Prescribed Lower and Upper Asymptotic Densities II
+
+In our [paper](https://doi.org/10.2478/udt-2024-0007) in *Uniform Distribution Theory*, Georges Grekos, Ram Krishna Pandey and I [prove](SumsetsWithPrescribedLowerAndUpperAsymptoticDensityII/SumsetsII.lean) that for $0 < a \le b < 1$ and integers $k \ge 2$ and $h \ge 0$, there is a single set $A \subseteq \mathbb{N}$ such that $kA+B$ has lower asymptotic density $a$ and upper asymptotic density $b$ for every nonempty finite set $B \subseteq \mathbb{N}$ with $\max B-\min B=h$.
+
+**Correction to Lemma 2.1.** The shifts $0$ and $h$ can leave gaps between the two intervals of residues. Lean verifies a [counterexample and a corrected formula](SumsetsWithPrescribedLowerAndUpperAsymptoticDensityII/SumsetsII/LemmaOne.lean). The [repair](SumsetsWithPrescribedLowerAndUpperAsymptoticDensityII/#correction-to-lemma-21) is straightforward. In the proof of Theorem 1, we can choose $p$ large enough that $h \le k(p-1)+1$. This closes the gaps and leaves Theorem 1 unchanged.
 
 ## Sumsets with Prescribed Lower and Upper Asymptotic Densities
 

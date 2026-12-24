@@ -1,0 +1,9 @@
+name = "prescribedSumsetsII"
+defaultTargets = ["SumsetsII"]
+
+[[require]]
+name = "prescribedSumsets"
+path = "../SumsetsWithPrescribedLowerAndUpperAsymptoticDensity"
+
+[[lean_lib]]
+name = "SumsetsII"
