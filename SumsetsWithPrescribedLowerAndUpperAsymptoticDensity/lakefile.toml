@@ -1,0 +1,9 @@
+name = "prescribedSumsets"
+defaultTargets = ["Sumsets"]
+
+[[require]]
+name = "additiveComplements"
+path = "../AdditiveComplementsOfGivenAsymptoticDensity"
+
+[[lean_lib]]
+name = "Sumsets"

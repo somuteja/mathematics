@@ -14,8 +14,17 @@ I use this repository to formalize my mathematical contributions in Lean 4.
 - [Additive complements for a given asymptotic density](AdditiveComplementsOfGivenAsymptoticDensity/), with Alain Faisant, Georges Grekos and Ram Krishna Pandey
 - [On Some Results on Practical Numbers](OnSomeResultsOnPracticalNumbers/), with Ting Hon Stanford Li and Andrzej Kukla
 - [On Sums of Practical Numbers and Polygonal Numbers](OnSumsOfPracticalNumbersAndPolygonalNumbers/), with Duc Van Khanh Tran
+- [Sumsets with Prescribed Lower and Upper Asymptotic Densities](SumsetsWithPrescribedLowerAndUpperAsymptoticDensity/), with Georges Grekos and Ram Krishna Pandey
 
 Each project includes Lean proofs, verification instructions, and a copy of the paper or a link to it.
+
+## Sumsets with Prescribed Lower and Upper Asymptotic Densities
+
+Georges Grekos, Ram Krishna Pandey and I published this [paper](https://doi.org/10.1007/s00009-022-02139-7) in the *Mediterranean Journal of Mathematics* **19**, Article 201 (2022).
+
+Given $0\le a\le b\le 1$ and an integer $k\ge 2$, we [construct](SumsetsWithPrescribedLowerAndUpperAsymptoticDensity/Sumsets/First.lean) a set $A\subseteq\mathbb{N}$ such that $kA$, the sum of $k$ copies of $A$, has lower asymptotic density $a$ and upper asymptotic density $b$.
+
+We also [prove](SumsetsWithPrescribedLowerAndUpperAsymptoticDensity/Sumsets/Second.lean) that a single set $A$ can give these prescribed densities for $A+B$ simultaneously for every nonempty finite set $B\subseteq\mathbb{N}$.
 
 ## On Sums of Practical Numbers and Polygonal Numbers
 
